@@ -1,4 +1,8 @@
 import tkinter as tk
+from tkinter import *
+from tkinter import ttk
+
+#python app.py to run the program
 
 root = tk.Tk()
 root.title("picBP")
